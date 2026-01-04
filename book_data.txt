@@ -1,0 +1,4 @@
+The Lightning Thief,Rick Riordan,100,0.35
+The Great Gatsby,F. Scott Fitzgerald,200,0.40
+The Giver,Lois Lowry,300,0.50
+The Darkest Minds,Alexandra Bracken,400,0.30
